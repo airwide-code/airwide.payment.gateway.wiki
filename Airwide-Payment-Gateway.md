@@ -2,6 +2,10 @@
 - payment gateway
 https://github.com/stripe/stripe-go/blob/master/account/client.go
 
-Paygate Host:
-https://secure.paygate.co.za/payhost/process.trans
+- payment interface
+https://github.com/PayGate/PayWeb3/blob/master/paygate.payweb3.php
+gosoap
+
+Paygate Endpoint:
+https://secure.paygate.co.za/payhost/process.trans?wsdl
 
