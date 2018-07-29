@@ -1,7 +1,7 @@
-- documentation
+- pay client api
 https://stripe.com/docs/api/go
+- pay client docs
 https://godoc.org/github.com/stripe/stripe-go
-
 - payment gateway
 https://github.com/stripe/stripe-go/blob/master/account/client.go
 https://github.com/stripe/openapi
